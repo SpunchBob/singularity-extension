@@ -1,0 +1,3 @@
+comment			= 'just singularity'
+default_version	= '0.0.1'
+module_pathname	= '$libdir/singularity_extension'
